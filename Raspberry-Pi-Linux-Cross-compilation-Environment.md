@@ -92,7 +92,8 @@ env PATH=$PATH make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- INSTALL_MOD_PATH
 Copy the kernel and DTBs onto the drive:
 
 ```
-cp arch/arm64/boot/Image /mnt/pi-fat32/kernel-tbs5520se.img
+cp arch/arm64/boot/zImage /mnt/pi-fat32/kernel-tbs5520se.img
+cp arch/arm/boot/dts/*.dtb /mnt/pi-fat32/
 cp arch/arm64/boot/dts/overlays/*.dtb* /mnt/pi-fat32/overlays/
 cp arch/arm64/boot/dts/overlays/README /mnt/pi-fat32/overlays/
 ```
